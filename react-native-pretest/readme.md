@@ -39,7 +39,11 @@ Bước 3: Chạy ứng dụng
 Chọn thiết bị Preview (Web, Android hoặc iOS) để xem kết quả.
 
 5. Cấu trúc thư mục
+
 App.js: Mã nguồn ứng dụng.
+
 TRA_LOI.md: Nội dung trả lời các câu hỏi.
+
 README.md: Hướng dẫn sử dụng.
+
 evidence/: Ảnh kết quả kiểm thử.
